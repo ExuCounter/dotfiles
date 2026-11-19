@@ -29,6 +29,10 @@ mcp:
       url: https://mcp.notion.com/mcp
       targets:
         - claude
+    slack:
+      url: https://mcp.slack.com/mcp
+      targets:
+        - claude
     tidewave:
       url: http://localhost:4000/tidewave/mcp
       targets:
