@@ -52,7 +52,7 @@ stops says why and leaves everything where it is.
      and this branch was never pushed.
    - End each turn with a report whose first line says what is true now." \
      '{name:$n, folder:$f, task:$t,
-       argv:["env","DISABLE_AUTO_COMPACT=1","claude","--name",$n,"--model","<model>","--effort","<effort>","--permission-mode","auto"]}')"
+       argv:["claude","--name",$n,"--model","<model>","--effort","<effort>","--permission-mode","auto"]}')"
    ```
 
    On failure, say the worktree is at its path with no agent, and stop.
