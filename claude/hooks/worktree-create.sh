@@ -19,7 +19,6 @@ if [ ! -d "$path" ]; then
   else
     git -C "$main" worktree add -b "$branch" "$path" "$(git -C "$cwd" rev-parse HEAD)" >&2
   fi
-  "$HOME/.claude/skills/spawn-worktree/prime.sh" "$main" "$path"
 fi
 
 echo "$path"
