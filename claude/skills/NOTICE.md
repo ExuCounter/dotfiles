@@ -1,6 +1,6 @@
 # Notice
 
-`grilling` and `wayfinder` come from [mattpocock/skills](https://github.com/mattpocock/skills), adapted. `grilling` ends each round on a question, so herdr's sidebar shows a mouse waiting on an answer.
+`wayfinder` comes from [mattpocock/skills](https://github.com/mattpocock/skills), adapted.
 
 ```
 MIT License

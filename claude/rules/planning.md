@@ -2,7 +2,9 @@
 
 When the person wants to plan something, or is unsure what they want, start with the
 `agent-skills:interview-me` skill and run it until they confirm the statement of intent. An idea
-that is already established goes to the `grilling` skill instead.
+that is already established goes to `anthropic-skills:grilling` instead; there, ask only costly
+choices (something outside the change depends on it, or the rest of the change rests on it),
+letter each option with what it costs, and end the round with "Your picks, e.g. 1A 2B?".
 
 From there, each phase is a step the person picks. When a phase ends, offer the next ones with a
 recommendation, and wait for their pick before running it:
