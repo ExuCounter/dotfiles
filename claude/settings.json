@@ -1,6 +1,7 @@
 {
   "env": {
-    "FORCE_HYPERLINK": "1"
+    "FORCE_HYPERLINK": "1",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
   },
   "permissions": {
     "defaultMode": "auto"
@@ -28,7 +29,12 @@
     "security-review": "user-invocable-only",
     "simplify": "user-invocable-only",
     "update-config": "user-invocable-only",
-    "workflow-authoring": "name-only"
+    "workflow-authoring": "name-only",
+    "anthropic-skills:built-in-browser": "user-invocable-only",
+    "anthropic-skills:chrome-browser": "user-invocable-only",
+    "anthropic-skills:computer-use": "user-invocable-only",
+    "anthropic-skills:deep-research": "user-invocable-only",
+    "anthropic-skills:linkedin-post-simple-style": "user-invocable-only"
   },
   "hooks": {
     "Notification": [
@@ -151,17 +157,24 @@
     "command": "bash \"$HOME/.claude/statusline-command.sh\""
   },
   "enabledPlugins": {
-    "agent-skills@addy-agent-skills": true,
     "datadog@claude-plugins-official": true,
     "feature-dev@claude-plugins-official": false,
     "mcp-server-dev@claude-plugins-official": false,
-    "typescript-lsp@claude-plugins-official": true
+    "typescript-lsp@claude-plugins-official": false,
+    "harness@common-ai-harness": true,
+    "agent-skills@common-ai-harness": true
   },
   "extraKnownMarketplaces": {
     "addy-agent-skills": {
       "source": {
         "source": "github",
         "repo": "addyosmani/agent-skills"
+      }
+    },
+    "common-ai-harness": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/volodymyrpotiichuk/Desktop/projects/prosapient/common-ai-harness"
       }
     }
   },
@@ -184,5 +197,89 @@
       "type": "http",
       "url": "http://localhost:4000/tidewave/mcp"
     }
-  }
+  },
+  "autoCompactWindow": 200000,
+  "deniedMcpServers": [
+    {
+      "serverName": "claude.ai 15Five"
+    },
+    {
+      "serverName": "claude.ai Asana"
+    },
+    {
+      "serverName": "claude.ai Canva"
+    },
+    {
+      "serverName": "claude.ai Figma"
+    },
+    {
+      "serverName": "claude.ai Google Calendar"
+    },
+    {
+      "serverName": "claude.ai Google Docs"
+    },
+    {
+      "serverName": "claude.ai Granola"
+    },
+    {
+      "serverName": "claude.ai Intercom"
+    },
+    {
+      "serverName": "claude.ai Linear"
+    },
+    {
+      "serverName": "claude.ai Microsoft 365"
+    },
+    {
+      "serverName": "claude.ai Miro"
+    },
+    {
+      "serverName": "claude.ai PitchBook Premium"
+    },
+    {
+      "serverName": "claude.ai PostHog"
+    },
+    {
+      "serverName": "claude.ai S&P Global"
+    },
+    {
+      "serverName": "claude.ai SecOps"
+    },
+    {
+      "serverName": "claude.ai Tableau Cloud"
+    },
+    {
+      "serverName": "claude.ai Wiz"
+    },
+    {
+      "serverName": "claude.ai Workable"
+    },
+    {
+      "serverName": "claude.ai ZoomInfo"
+    },
+    {
+      "serverName": "claude.ai Zoom for Claude"
+    },
+    {
+      "serverName": "claude.ai monday.com"
+    },
+    {
+      "serverName": "claude.ai proSapient Alfa (Test)"
+    },
+    {
+      "serverName": "claude.ai DBhub (DWH)"
+    },
+    {
+      "serverName": "claude.ai Atlassian MCP"
+    },
+    {
+      "serverName": "claude.ai Claude Data"
+    },
+    {
+      "serverName": "GitLab"
+    },
+    {
+      "serverName": "slack"
+    }
+  ]
 }

@@ -16,7 +16,8 @@ recommendation, and wait for their pick before running it:
   when missing.
 - `/build` implements the next task; `/build auto` works through them. For a plan of more than ~3
   tasks, run each `/build` from this session in a fresh `general-purpose` subagent on `sonnet`,
-  given the task's text and "tick it and commit", one task after another.
+  given the task's text, "tick it and commit", and the report shape from `agents.md`, one task
+  after another.
 - `/review` checks the change; `/ship` instead when it is risky.
 - Commit when the person says.
 
