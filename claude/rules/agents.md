@@ -11,8 +11,6 @@
 
 ## Context
 
-- One task per session. When the task is done, or the status line leaves the green zone, write the
-  handoff and continue in a fresh session from it.
 - Screenshots and other images go to a file and to a subagent that compares them and answers in
   text. The orchestrating session reads an image only when the person asks.
 
